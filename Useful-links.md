@@ -39,8 +39,6 @@ Python is the main programming language of machine and deep learning solutions w
 * [Python webpage](https://www.python.org/)
 * Any of great Python courses available in Web
 
-Minerva code is written in Python 3.5.
-
 ## Jupyter notebook
 
 Jupyter notebook is a web application allowing you to work with the code in an aesthetic interactive way. To learn more about Jupyter notebook, check:
