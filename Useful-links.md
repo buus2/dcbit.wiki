@@ -1,4 +1,4 @@
-Here we gather definitions and links related to basic machine and deep learning ideas and technologies.
+Here I gather definitions and links related to basic machine and deep learning ideas and technologies.
 
 # Machine and deep learning ideas
 
@@ -18,7 +18,14 @@ Deep learning is, in a nutshell, machine learning based on artificial neural net
 * [Courses](http://www.fast.ai/) by fast.ai
 * [Starting deep learning hands-on: image classification on CIFAR-10](https://blog.deepsense.ai/deep-learning-hands-on-image-classification/) by Piotr Migdał
 * Other [blog posts](https://blog.deepsense.ai/) by deepsense.ai
+* [Image kernels](http://setosa.io/ev/image-kernels/)
 * [Feature visualization](https://distill.pub/2017/feature-visualization/) by Distill
+
+## State of the art methods
+
+If you want to learn about state of the art methods in particular tasks, check:
+* [Browse state-of-the-art](https://paperswithcode.com/sota)
+* [Deep learning for anomaly detection: a survey](https://arxiv.org/pdf/1901.03407.pdf)
 
 Also, if you want to be up-to-date with the newest deep learning ideas and achievements, track posts on platforms like:
 * [reddit.com/r/machinelearning](reddit.com/r/machinelearning)
@@ -68,7 +75,4 @@ PyTorch is a deep learning framework by Facebook, which offers creating and trai
 
 ## Neptune
 
-Neptune is a machine learning lab which we created to make data scientists’ life easier. To learn more about Neptune, check:
-* [Neptune webpage](https://neptune.ml/)
-* [Blog posts](https://blog.deepsense.ai/) by deepsense.ai
-* Open starters for kaggle competitions [Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge/discussion/49231) and [2018 Data Science Bowl](https://www.kaggle.com/c/data-science-bowl-2018/discussion/47590) based on Neptune.
+Neptune is a machine learning lab created to make data scientists’ life easier. To learn more about Neptune, check [Neptune webpage](https://neptune.ml/).
