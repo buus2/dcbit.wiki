@@ -26,6 +26,7 @@ Deep learning is, in a nutshell, machine learning based on artificial neural net
 If you want to learn about state of the art methods in particular tasks, check:
 * [Browse state-of-the-art](https://paperswithcode.com/sota)
 * [Deep learning for anomaly detection: a survey](https://arxiv.org/pdf/1901.03407.pdf)
+* [Papers with code](https://paperswithcode.com)
 
 Also, if you want to be up-to-date with the newest deep learning ideas and achievements, track posts on platforms like:
 * [reddit.com/r/machinelearning](reddit.com/r/machinelearning)
